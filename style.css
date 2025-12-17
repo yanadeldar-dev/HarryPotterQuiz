@@ -1,0 +1,118 @@
+body {
+    background-color: rgb(103, 45, 45);
+    margin: 0px;
+}
+
+.back {
+    background: #000000 url(https://images.unsplash.com/photo-1551269901-5c5e14c25df7?q=80&w=2669&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D) repeat-x;
+    background-position-x: 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-clip: content-box;
+    background-attachment: fixed;
+}
+
+.cover {
+    background-image: linear-gradient(to left, #ffffff3c 0%, #f9f9fa 100%);
+}
+
+
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 0;
+    text-shadow: 1px 1px 2px white, 0 0 1em black;
+    font-style: italic;
+    color: black;
+    text-align: center;
+}
+
+h3 {
+    font-size: 25px;
+    margin: 30px;
+    text-align: center;
+    color: black;
+}
+
+.music {
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    color: black;
+    overflow: hidden;
+    padding: 30px;
+    font-family: 'Libre Baskerville', serif;
+}
+
+#play {
+    justify-content: center;
+    border: none;
+    margin-top: 20px;
+    background: none;
+}
+
+#pauseButton {
+    display: none;
+    justify-content: center;
+    border: none;
+}
+
+label {
+    font-size: 22px;
+    margin: 10px;
+}
+
+span {
+    padding: 10px;
+    font-size: 15px;
+}
+
+
+.question {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin: 10px;
+    padding: 10px;
+    font-family: 'Libre Baskerville', serif;
+}
+
+.btn {
+    box-shadow: 0 5px 15px 0 rgb(231, 153, 111);
+    transition: 1s;
+    font-family: 'Libre Baskerville', serif;
+    border-radius: 10px;
+    font-size: 22px;
+    padding: 15px;
+    margin: 15px;
+    width: 30%;
+}
+
+.btn:hover {
+    transform: translate(0, -3px);
+    box-shadow: 0 20px 40px 0 rgb(231, 153, 111);
+}
+
+.submit {
+    display: flex;
+    justify-content: center;
+}
+
+.par {
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#disp {
+    width: 20%;
+    margin: 10px;
+    font-size: 22px;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+}
+

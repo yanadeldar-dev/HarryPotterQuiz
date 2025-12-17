@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>HarryPotterQuiz</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap" rel="stylesheet">
+   </head>
+   <body>
+      <div class="back">
+         <div class="cover">
+            <div class="music">
+               <audio id="myAudio" src="Harry-Potter-Theme.mp3" loop="loop" autoplay="autoplay" ></audio>
+               <button id="play"><img id="playButton" src="https://img.icons8.com/badges/48/play.png" alt="Play button" width="50px"> <img id="pauseButton" src="https://img.icons8.com/ios-filled/50/FFFFFF/pause--v1.png" alt="Pause" width="50px"></button>
+            </div>
+            <form>
+               <h1>Harry Potter Quiz</h1>
+               <h3>
+               Every Hogwarts student wants to get as many house points as they can. How many points can you get when you test your house points knowledge?</h3>
+               <div class="question">
+                  <label>1. How many house points did Professor Sprout give Harry for handing over a watering can?</label>
+                  <span><input type="radio" name="question1">10</span>
+                  <span><input type="radio" name="question1">5</span>
+                  <span><input type="radio" name="question1">15</span>
+                  <span><input type="radio" name="question1" class="answer">20</span>
+               </div>
+               <div class="question">
+                  <label>2. What did Ron throw a Malfoy that caused Snape to take 50 points from him?</label>
+                  <span><input type="radio" name="question2">a Flobberworm</span>
+                  <span><input type="radio" name="question2" class="answer">A crocodile heart</span>
+                  <span><input type="radio" name="question2">Boomslang skin</span>
+                  <span><input type="radio" name="question2">a handful of frogspawn</span>
+               </div>
+               <div class="question">
+                  <label>3. What was Gryffindor's total house points when they won the House Cup in Harry's first year?</label>
+                  <span><input type="radio" name="question3">472</span>
+                  <span><input type="radio" name="question3">368</span>
+                  <span><input type="radio" name="question3" class="answer">482</span>
+                  <span><input type="radio" name="question3">345</span>
+               </div>
+               <div class="question">
+                  <label>4. How many house points did each student get for defeating a Boggart in Professor Lupin's class?</label>
+                  <span><input type="radio" name="question4">20</span>
+                  <span><input type="radio" name="question4">10</span>
+                  <span><input type="radio" name="question4">15</span>
+                  <span><input type="radio" name="question4" class="answer">5</span>
+               </div>
+               <div class="question">
+                  <label>5. At the end of Philosopher's Stone, why did Professor Dumbledore award Neville house points?</label>
+                  <span><input type="radio" name="question5">For standing up to his enemies</span>
+                  <span><input type="radio" name="question5">For answering a question correctly</span>
+                  <span><input type="radio" name="question5" class="answer">For standing up to his friends</span>
+                  <span><input type="radio" name="question5">For performing Wingardium Leviosa successfully</span>
+               </div>
+               <div class="question">
+                  <label>6. What did Crabbe, Goyle, Malfoy and Flint pretend to be during a Quidditch match that caused Professor McGonagall take 50 points from them?</label>
+                  <span><input type="radio" name="question6">Werewolves</span>
+                  <span><input type="radio" name="question6">Inferi</span>
+                  <span><input type="radio" name="question6">Ghosts</span>
+                  <span><input type="radio" name="question6" class="answer">Dementors</span>
+               </div>
+               <div class="question">
+                  <label>7. When Harry and Ron returned from the Chamber of Secrets, how many house points did Dumbledore award each of them?</label>
+                  <span><input type="radio" name="question7">150</span>
+                  <span><input type="radio" name="question7">100</span>
+                  <span><input type="radio" name="question7">50</span>
+                  <span><input type="radio" name="question7" class="answer">200</span>
+               </div>
+               <div class="question">
+                  <label>8. Who took points from Hermione for being 'an insufferable know-it-all'?</label>
+                  <span><input type="radio" name="question8">Professor Moody</span>
+                  <span><input type="radio" name="question8">Malfoy</span>
+                  <span><input type="radio" name="question8">Professor Umbridge</span>
+                  <span><input type="radio" name="question8" class="answer">Professor Snape</span>
+               </div>
+               <div class="question">
+                  <label>9. When he was a member of Inquisitorial Squad, which Hufflepuff did Malfoy take points from for contradicting him?</label>
+                  <span><input type="radio" name="question9">Justin Finch-Fletchley</span>
+                  <span><input type="radio" name="question9">Susan Bones</span>
+                  <span><input type="radio" name="question9">Hannah Abbott</span>
+                  <span><input type="radio" name="question9" class="answer">Ernie Macmillian</span>
+               </div>
+               <div class="question">
+                  <label>10. How many points did Dumbledore award Hermione 'for the use of cool logic in the face of fire'?</label>
+                  <span><input type="radio" name="question10">200</span>
+                  <span><input type="radio" name="question10">100</span>
+                  <span><input type="radio" name="question10">125</span>
+                  <span><input type="radio" name="question10" class="answer">50</span>
+               </div>
+               <div class="submit">
+                  <button type = "submit" class="btn">Check my result</button>
+               </div>
+               <div class="par">
+                  <p id="disp"></p>
+               </div>
+            </form>
+         </div>
+      </div>
+      <script src="script.js"></script>
+   </body>
+</html>
